@@ -252,6 +252,16 @@ class PaymentsStream(ReleasedStream):
         th.Property("Reference", th.StringType),
         th.Property("PaymentStatus", th.StringType),
         th.Property("PaymentType", th.StringType),
+        th.Property(
+            "AccountId",
+            th.StringType,
+            description="Id of the account the payment was deposited to",
+        ),
+        th.Property(
+            "AccountCode",
+            th.StringType,
+            description="Code of the account the payment was deposited to",
+        ),
         th.Property("CreatedDate", th.DateTimeType),
         th.Property(
             "UpdatedDate",
